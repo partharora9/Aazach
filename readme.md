@@ -1,96 +1,23 @@
-# ANTRIKSH — Motion Graphics Designer | Video Editor | Graphic Designer
+# ANTRIKSH — 3D Room & XP Desktop Portfolio (`Antriksh XP`)
 
-> A 3D interactive portfolio website built with Three.js, React, TypeScript, and Webpack. Features an interactive 3D room and desktop computer experience showcasing motion design, video editing, VFX compositing, and visual communication work.
+Interactive 3D room & desktop portfolio for **ANTRIKSH** (Motion Graphics Designer | Video Editor | Graphic Designer), built with Three.js (`r187`) and plain ES modules.
 
----
+## Profile & Content Source
+- Content, CV PDF, portrait, and metadata migrated from `Aazach`.
+- UI architecture and 3D XP desktop shell adapted from `kayzee-xp` (designed and directed by Kshitiz Mittal).
+- License: [LICENSE.md](LICENSE.md) (MIT — Antriksh) plus credit notice to Kshitiz Mittal for the original `kayzee-xp` architecture.
 
-## 👤 Profile & Contact
-
-- **Name**: ANTRIKSH (Dev Baisoya)
-- **Role**: Motion Graphics Designer | Video Editor | Graphic Designer
-- **Email**: [devbaisoya36@gmail.com](mailto:devbaisoya36@gmail.com)
-- **Phone**: [+91 98717 84187](tel:+919871784187)
-- **Portfolio**: [https://www.behance.net/devbaisoya](https://www.behance.net/devbaisoya)
-- **Location**: H No-31, Aliganj, Kotla Mubarakpur, South Delhi, Delhi, 110003
-
----
-
-## 📄 Professional Summary
-
-Creative and detail-oriented visual designer specializing in Motion Graphics, Video Editing, and Graphic Design. Skilled in creating engaging visual content, animated graphics, promotional videos, and digital designs. Proficient in Adobe After Effects, Premiere Pro, Photoshop, and Illustrator, with a strong interest in visual storytelling, animation, and creative content production. Eager to contribute creative ideas and technical skills to a professional creative team.
-
----
-
-## ⚡ Core Skills
-
-- Motion Graphics & 2D Animation
-- Video Editing & Post-Production
-- Graphic Design & Visual Communication
-- Logo Animation & Kinetic Typography
-- Social Media Creatives & Promotional Content
-- Visual Storytelling & Composition
-- VFX Compositing & Editing
-
----
-
-## 🛠️ Software Proficiency
-
-- **Adobe After Effects**: Motion Graphics & Animation
-- **Adobe Premiere Pro**: Video Editing & Post-Production
-- **Adobe Photoshop**: Image Editing & Digital Design
-- **Adobe Illustrator**: Vector Graphics & Design
-
----
-
-## 🎓 Education
-
-1. **Bachelor of Arts (BA)** (Pursuing) — PGDAV College, University of Delhi
-2. **VFX Compositing & Editing** (2024 to 2025) — Arena Animation, South Extension
-3. **Senior Secondary Education (Class XII)** (2021) — National Institute of Open Schooling (NIOS)
-
----
-
-## 💼 Projects & Creative Work
-
-1. **Motion Graphics & Animation**
-   - Created animated visual content and explored motion design techniques.
-   - Worked on animation concepts focused on typography, transitions, and visual storytelling.
-2. **Video Editing & Post-Production**
-   - Developed video-editing projects with a focus on pacing, transitions, and engaging visual presentation.
-   - Explored editing workflows and post-production techniques for digital content.
-3. **Graphic Design & Visual Content**
-   - Created graphic design concepts for digital media and promotional visuals.
-   - Applied typography, composition, and visual hierarchy to design work.
-
----
-
-## 🌟 Professional Attributes
-
-- Creative thinking and attention to detail
-- Visual problem-solving
-- Adaptability and willingness to learn
-- Time management and teamwork
-
----
-
-## 🎯 Career Objective
-
-To join a creative team as a Motion Graphics Designer, contributing to animation, video production, and visual design projects while continuously developing my skills in motion design and post-production.
-
----
-
-## 🚀 Development Setup
-
+## Run Locally
 ```bash
-# Install dependencies
-npm install
-
-# Run local development server (Webpack Dev Server on port 8080)
-npm run dev
-
-# Build for production
-npm run build
-
-# Serve production build using Express server
-npm start
+cd site
+node dev/server.mjs
 ```
+Then open:
+- Desktop: `http://127.0.0.1:7500/` (or `http://127.0.0.1:7500/?desktop`)
+- 3D Room: `http://127.0.0.1:7500/room`
+- Direct CV: `http://127.0.0.1:7500/?open=resume`
+
+## Deploy (Vercel)
+1. Set the Vercel project **Root Directory** to `site`.
+2. Deploy with `vercel` (or connect the GitHub repository).
+3. Optional environment variables (for Contact email via Resend or Admin Control Panel): `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `BLOB_READ_WRITE_TOKEN`.

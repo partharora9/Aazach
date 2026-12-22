@@ -1,0 +1,66 @@
+{
+ "settings": {
+  "displayName": "ANTRIKSH",
+  "nickname": "Antriksh",
+  "role": "Motion Graphics Designer · Video Editor · Graphic Designer",
+  "location": "H No-31, Aliganj, Kotla Mubarakpur, South Delhi, Delhi, 110003",
+  "about": "Creative and detail-oriented visual designer specializing in Motion Graphics, Video Editing, and Graphic Design. Skilled in creating engaging visual content, animated graphics, promotional videos, and digital designs. Proficient in Adobe After Effects, Premiere Pro, Photoshop, and Illustrator, with a strong interest in visual storytelling, animation, and creative content production. Eager to contribute creative ideas and technical skills to a professional creative team.",
+  "contactEmail": "devbaisoya36@gmail.com",
+  "phone": "+91 98717 84187",
+  "behance": "https://www.behance.net/devbaisoya",
+  "linkedin": "",
+  "resumePdfUrl": "/data/Antriksh_CV.pdf",
+  "spotifyPlaylist": "https://open.spotify.com/playlist/2kuDwEz8K3YTGo2rHaLVhn?si=iwHU6nUNS1mY9szyhwngSQ",
+  "featured": "motion-graphics-animation"
+ },
+ "projects": [
+  {
+   "id": "motion-graphics-animation",
+   "title": "Motion Graphics & Animation",
+   "category": "Motion Design",
+   "year": "",
+   "description": "Created animated visual content and explored motion design techniques. Worked on animation concepts focused on typography, transitions, and visual storytelling.",
+   "highlights": [
+    "Created animated visual content and explored motion design techniques.",
+    "Worked on animation concepts focused on typography, transitions, and visual storytelling."
+   ],
+   "tools": ["Adobe After Effects", "Kinetic Typography", "2D Motion"],
+   "url": "https://www.behance.net/devbaisoya",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "video-editing-post-production",
+   "title": "Video Editing & Post-Production",
+   "category": "Video Editing",
+   "year": "",
+   "description": "Developed video-editing projects with a focus on pacing, transitions, and engaging visual presentation. Explored editing workflows and post-production techniques for digital content.",
+   "highlights": [
+    "Developed video-editing projects with a focus on pacing, transitions, and engaging visual presentation.",
+    "Explored editing workflows and post-production techniques for digital content."
+   ],
+   "tools": ["Adobe Premiere Pro", "Pacing & Rhythm", "Audio Sync"],
+   "url": "https://www.behance.net/devbaisoya",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "graphic-design-visual-content",
+   "title": "Graphic Design & Visual Content",
+   "category": "Graphic Design",
+   "year": "",
+   "description": "Created graphic design concepts for digital media and promotional visuals. Applied typography, composition, and visual hierarchy to design work.",
+   "highlights": [
+    "Created graphic design concepts for digital media and promotional visuals.",
+    "Applied typography, composition, and visual hierarchy to design work."
+   ],
+   "tools": ["Adobe Photoshop", "Adobe Illustrator", "Key Visuals"],
+   "url": "https://www.behance.net/devbaisoya",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  }
+ ]
+}
