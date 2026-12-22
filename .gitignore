@@ -3,6 +3,7 @@ ADMIN-PASSWORD.txt
 .env*
 .vercel/
 node_modules/
+public/
 .DS_Store
 site/dev/.data/
 
