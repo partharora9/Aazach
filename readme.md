@@ -13,9 +13,9 @@ cd site
 node dev/server.mjs
 ```
 Then open:
-- Desktop: `http://127.0.0.1:7500/` (or `http://127.0.0.1:7500/?desktop`)
-- 3D Room: `http://127.0.0.1:7500/room`
-- Direct CV: `http://127.0.0.1:7500/?open=resume`
+- 3D Room (default): `http://127.0.0.1:7500/` (also `/room`)
+- XP Desktop: `http://127.0.0.1:7500/desktop` (or `http://127.0.0.1:7500/desktop?desktop`)
+- Direct CV: `http://127.0.0.1:7500/desktop?open=resume`
 
 ## Deploy (Vercel)
 1. Set the Vercel project **Root Directory** to `site`.

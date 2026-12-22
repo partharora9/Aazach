@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ANTRIKSH — Motion Graphics Designer | Video Editor | Graphic Designer</title>
+<meta name="description" content="Creative and detail-oriented visual designer specializing in Motion Graphics, Video Editing, and Graphic Design. Proficient in Adobe After Effects, Premiere Pro, Photoshop, and Illustrator.">
+<meta name="keywords" content="Antriksh, Motion Graphics Designer, Video Editor, Graphic Designer, VFX Compositing, Adobe After Effects, Premiere Pro, Photoshop, Illustrator, Visual Storytelling, Delhi">
+<meta name="author" content="ANTRIKSH">
+<meta name="theme-color" content="#245edc">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antriksh XP">
+<meta property="og:title" content="ANTRIKSH — Motion Graphics Designer | Video Editor | Graphic Designer">
+<meta property="og:description" content="Creative and detail-oriented visual designer specializing in Motion Graphics, Video Editing, and Graphic Design. Proficient in Adobe After Effects, Premiere Pro, Photoshop, and Illustrator.">
+<meta property="og:image" content="/images/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ANTRIKSH — Motion Graphics Designer | Video Editor | Graphic Designer">
+<meta name="twitter:description" content="Motion Graphics Designer | Video Editor | Graphic Designer · South Delhi, Delhi.">
+<meta name="twitter:image" content="/images/preview.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="xp.css">
+<script>
+  // which screen to paint first: boot (first visit) / login (returning) / direct (deep link) / shot (hero render)
+  (function () {
+    var q = location.search, mode = 'boot';
+    try { if (localStorage.getItem('axp.seen')) mode = 'login'; } catch (_) {}
+    if (/[?&](open|desktop)\b/.test(q)) mode = 'direct';
+    if (/[?&]shot\b/.test(q)) mode = 'shot';
+    window.__kzMode = mode;
+    document.documentElement.className = 'kz-mode-' + mode + (mode === 'boot' || mode === 'direct' ? ' kz-wait' : '');
+    if (mode === 'boot') {
+      var skip = function () { window.__kzSkip = true; };
+      addEventListener('pointerdown', skip, { once: true }); addEventListener('keydown', skip, { once: true });
+    }
+  })();
+  // ?shot: surface every failure visibly so a screenshot can't hide it
+  (function () {
+    if (!/[?&]shot\b/.test(location.search)) return;
+    function box() {
+      var b = document.getElementById('errbox');
+      if (!b) { b = document.createElement('pre'); b.id = 'errbox'; (document.body || document.documentElement).appendChild(b); }
+      return b;
+    }
+    window.__kzErr = function (t) { box().textContent += t + '\n'; };
+    window.onerror = function (m, s, l, c, e) { window.__kzErr('ERROR: ' + m + ' @ ' + s + ':' + l + ':' + c + (e && e.stack ? '\n' + e.stack : '')); };
+    window.addEventListener('unhandledrejection', function (e) { var r = e.reason; window.__kzErr('REJECTION: ' + (r && (r.stack || r.message) || r)); });
+    var ce = console.error.bind(console);
+    console.error = function () { try { window.__kzErr('console.error: ' + Array.prototype.map.call(arguments, String).join(' ').slice(0, 1200)); } catch (_) {} ce.apply(null, arguments); };
+    setTimeout(function () { if (!window.__kzReady) window.__kzErr('NOT READY after 10s (module never finished)'); }, 10000);
+  })();
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js" crossorigin>
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div id="css3d-labels"></div>
+  <div id="css3d"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="taskbar" role="toolbar" aria-label="Taskbar"></div>
+  <div id="grain" aria-hidden="true"></div>
+  <div id="crt" aria-hidden="true"></div>
+
+  <!-- boot (first visit): doubles as the loader while the world is built -->
+  <div id="kz-boot" class="kz-screen" aria-label="Antriksh XP is starting">
+    <div class="boot-center">
+      <div class="kz-flag" aria-hidden="true"></div>
+      <div class="boot-mark">
+        <div class="boot-owner">ANTRIKSH<sup>®</sup></div>
+        <div class="wordmark"><span class="wm-name">Antriksh</span><span class="wm-xp">xp</span></div>
+      </div>
+      <div class="boot-bar" role="progressbar" aria-label="Loading"><div class="boot-blocks"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="boot-copy">Copyright © 2026 ANTRIKSH</div>
+    <div class="boot-foot">Portfolio Edition</div>
+    <div class="boot-skip">Click or press any key to skip</div>
+  </div>
+
+  <!-- login (returning visitors land here) -->
+  <div id="kz-login" class="kz-screen" aria-label="Welcome">
+    <div class="login-top"></div>
+    <div class="login-mid">
+      <div class="login-left">
+        <div class="kz-logo small" aria-hidden="true"></div>
+        <div class="wordmark"><span class="wm-name">Antriksh</span><span class="wm-xp">xp</span></div>
+        <div class="wm-tag">Motion Graphics · Video Editing · Graphic Design</div>
+        <p class="login-hint">To begin, click ANTRIKSH to log in</p>
+      </div>
+      <div class="login-divider" aria-hidden="true"></div>
+      <div class="login-right">
+        <button class="user-tile" id="kz-user" type="button">
+          <span class="user-pic"><img src="/images/profile-photo.jpg" alt="ANTRIKSH" style="width:100%;height:100%;object-fit:cover;border-radius:3px;"></span>
+          <span class="user-text"><span class="user-name">ANTRIKSH</span><span class="user-role">Motion Graphics · Video Editing · Graphic Design</span></span>
+        </button>
+        <div class="tod-chooser" role="radiogroup" aria-label="Time of day on the hill">
+          <button type="button" class="tod-pick" role="radio" data-tod="day" aria-checked="false"><span class="tp-ico" data-ico="sun"></span>Day</button>
+          <button type="button" class="tod-pick" role="radio" data-tod="sunset" aria-checked="false"><span class="tp-ico" data-ico="sunset"></span>Sunset</button>
+          <button type="button" class="tod-pick" role="radio" data-tod="night" aria-checked="false"><span class="tp-ico" data-ico="moon"></span>Night</button>
+        </div>
+      </div>
+    </div>
+    <div class="login-bot">
+      <button class="login-off" id="kz-login-off" type="button"><span class="off-ico"></span>Turn off Antriksh XP</button>
+      <span class="login-note">After you log on, my CV is one double-click away.</span>
+    </div>
+  </div>
+
+  <!-- after the user tile: XP-style "Welcome" while the desktop gets ready -->
+  <div id="kz-welcome" class="kz-screen" aria-live="polite">
+    <div class="login-top"></div>
+    <div class="welcome-mid"><div class="welcome-word">welcome</div><div class="welcome-sub">Loading your personal settings…</div></div>
+    <div class="login-bot"></div>
+  </div>
+
+  <!-- deep links: a quiet cover while the world loads -->
+  <div id="kz-direct" class="kz-screen" aria-hidden="true"><div class="direct-msg">Loading Antriksh XP…</div></div>
+
+  <!-- summary for search engines, screen readers and no-JS visitors -->
+  <main id="kz-seo" class="sr-only">
+    <h1>ANTRIKSH</h1>
+    <p>Motion Graphics Designer | Video Editor | Graphic Designer · South Delhi, Delhi, India.</p>
+    <p>Creative and detail-oriented visual designer specializing in Motion Graphics, Video Editing, and Graphic Design. Proficient in Adobe After Effects, Premiere Pro, Photoshop, and Illustrator, with a strong interest in visual storytelling, animation, and creative content production.</p>
+    <nav aria-label="Portfolio">
+      <ul>
+        <li><a href="/desktop?open=resume">My resume</a></li>
+        <li><a href="/desktop?open=projects">My projects</a></li>
+        <li><a href="/desktop?open=about">About me</a></li>
+        <li><a href="/desktop?open=contact">Contact me</a></li>
+        <li><a href="https://www.behance.net/devbaisoya" rel="me">Behance</a></li>
+        <li><a href="mailto:devbaisoya36@gmail.com">devbaisoya36@gmail.com</a></li>
+        <li><a href="tel:+919871784187">+91 98717 84187</a></li>
+      </ul>
+    </nav>
+  </main>
+  <noscript>
+    <div class="noscript">
+      <h1>ANTRIKSH</h1>
+      <p>Motion Graphics Designer | Video Editor | Graphic Designer · South Delhi, Delhi, India</p>
+      <p>This portfolio is a 3D desktop and needs JavaScript. Meanwhile: <a href="https://www.behance.net/devbaisoya">Behance</a> · <a href="mailto:devbaisoya36@gmail.com">Email</a> · <a href="tel:+919871784187">+91 98717 84187</a></p>
+    </div>
+  </noscript>
+
+  <script type="module" src="lib/boot.js"></script>
+  <script type="module" src="main.js" onerror="window.__kzErr && window.__kzErr('module script failed to load')"></script>
+</body>
+</html>
